@@ -1,0 +1,6 @@
+{
+  "name": "Car For Sale Simulation",
+  "description": "Realistic 3D first-person car dealership simulation featuring 95 global car brands, dusty and damaged vehicles, open-world car market, village barn finds, luxury auctions, repair garage, and car wash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
